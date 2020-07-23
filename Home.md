@@ -4,4 +4,4 @@ What began as a confidence-building, sharing, and exploration of the Nord G1 Mod
 
 Mp3's have been uploaded to [Bandcamp](https://mono-log.bandcamp.com).
 
-Patches are available on [Github](https://github.com/sm-ll/nord-modular-g1-patches)
+Nord G1 patches are available on [Github](https://github.com/sm-ll/nord-modular-g1-patches)
